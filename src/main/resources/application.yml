@@ -1,0 +1,7 @@
+nginx4j:
+  port: 8085
+  locations:
+    - path: /api/
+      proxyPass: http://localhost:3000
+    - path: /
+      root: ./static
