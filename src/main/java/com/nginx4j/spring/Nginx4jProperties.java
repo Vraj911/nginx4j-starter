@@ -11,3 +11,6 @@ public class Nginx4jProperties {
     public List<LocationConfig> getLocations() { return locations; }
     public void setLocations(List<LocationConfig> locations) { this.locations = locations; }
 }
+
+
+
